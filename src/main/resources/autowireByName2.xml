@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+
+    <bean id="phone1" class="com.example.autowire.name2.SpecificationsP1">
+        <property name="Brand" value="Samsung"/>
+        <property name="Model" value="S25 Ultra"/>
+    </bean>
+
+    <bean id="phone2" class="com.example.autowire.name2.SpecificationsP2">
+        <property name="Brand" value="Iphone"/>
+        <property name="Model" value="16 Pro Max"/>
+    </bean>
+
+    <bean id="phone" class="com.example.autowire.name2.phones" autowire="byName"/>
+
+</beans>
